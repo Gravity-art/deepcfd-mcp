@@ -1,0 +1,2 @@
+class DeepCFDError(Exception):
+    pass
