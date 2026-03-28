@@ -2,7 +2,9 @@
 
 启动服务
 git clone https://github.com/Gravity-art/deepcfd-mcp.git
+
 pip install -r requirements.txt
+
 python run.py
 
 获取工具列表
